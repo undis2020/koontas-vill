@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>쿤타스 마을</title>
+<meta name="theme-color" content="#bfe7f2">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="쿤타스 마을">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <header class="hud">
+    <div class="hud-row">
+      <div class="vname" id="vname">쿤타스 마을</div>
+      <div class="lvwrap"><span class="lv" id="lvl">Lv.1</span><div class="xp"><div id="xpbar"></div></div></div>
+    </div>
+    <div class="hud-row">
+      <div class="money"><i class="coin big"></i><span id="coins">0</span></div>
+      <div class="ips" id="ips">초당 +0</div>
+    </div>
+    <div class="hud-row small">
+      <span class="chip">✨ <span id="charm"></span></span>
+      <span class="chip">🙂 <span id="res"></span></span>
+    </div>
+  </header>
+
+  <div id="stage">
+    <canvas id="map"></canvas>
+    <div id="banner" class="banner" hidden></div>
+    <button id="goal" class="goal" hidden></button>
+  </div>
+
+  <nav class="bottom">
+    <button id="btnBuild"><span class="ic">🏡</span>짓기</button>
+    <button id="btnDeco"><span class="ic">🌷</span>꾸미기</button>
+    <button id="btnMenu"><span class="ic">⚙️</span>설정</button>
+  </nav>
+</div>
+
+<div id="backdrop"></div>
+<div id="sheet"><div class="grab"></div><div id="sheetBody"></div></div>
+<div id="modal"></div>
+<div id="toast"></div>
+
+<script src="data.js"></script>
+<script src="draw.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
